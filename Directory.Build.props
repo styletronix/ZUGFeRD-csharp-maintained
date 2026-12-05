@@ -2,10 +2,10 @@
   <!--
     Maintenance fork of ZUGFeRD-csharp (Stephan Stapel, Apache-2.0).
     The version is defined here and only here (SemVer). Assembly names and namespaces stay as in the original,
-    so existing code keeps compiling; only the NuGet package IDs differ (ChriveSolutions.*).
+    so existing code keeps compiling; the NuGet packages use their own package IDs.
   -->
   <PropertyGroup>
-    <Version>18.1.0</Version>
+    <Version>18.1.1</Version>
     <AssemblyVersion>$(Version)</AssemblyVersion>
     <FileVersion>$(Version)</FileVersion>
     <Authors>Stephan Stapel; chrive-solutions e.U.</Authors>
